@@ -1,0 +1,10 @@
+Part,Quantity 32 motors,Quantity 24 motors,Flat size mm,Folded outside mm,Folds,Weight g
+C_link_XM540,20,12,54.0 x 151.9,54.0 x 52.0 x 50.8,2,43.7
+bracket_XM540,32,32,52.0 x 53.9,52.0 x 46.8 x 8.6,1,9.8
+bracket_MX64,16,0,52.0 x 45.0,52.0 x 38.1 x 8.3,1,7.9
+C_link_MX106,4,4,54.0 x 157.9,54.0 x 53.8 x 53.5,2,45.6
+holder_MX106,4,4,52.0 x 114.1,52.0 x 40.6 x 35.8,2,21.3
+ring_MX64,8,0,dia 27,flat,0,2.7
+bracket_MX106,0,0,52.0 x 47.5,52.0 x 40.6 x 8.3,1,8.2
+C_link_MX28,0,0,54.0 x 151.9,54.0 x 52.0 x 50.8,2,44.2
+bracket_MX28,0,0,52.0 x 43.0,52.0 x 34.1 x 10.3,1,8.0
